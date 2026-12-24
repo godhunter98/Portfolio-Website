@@ -1,12 +1,3 @@
-const clock = new Intl.DateTimeFormat('en-GB', {
-  timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit'
-});
-function showTime() {
-  document.querySelector('#time').textContent = clock.format(new Date()) + ' IST';
-}
-showTime();
-setInterval(showTime, 10000);
-
 function setupChoices(selector, render) {
   const buttons = document.querySelectorAll(selector + ' button');
   buttons.forEach((button, index) => {

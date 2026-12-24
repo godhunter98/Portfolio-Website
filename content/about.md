@@ -2,7 +2,7 @@
 title: About me
 description: My work at Citi and Symbal building AI applications and evaluating financial models.
 ---
-I’m Harsh Malik, an AI application engineer based in Gurugram, India. My background in finance shapes the questions I ask when I build software. Where did this number come from? What happens if the data is incomplete? Can someone check how the agent reached its answer?
+I’m Harsh Malik, an AI application engineer. My background in finance shapes the questions I ask when I build software. Where did this number come from? What happens if the data is incomplete? Can someone check how the agent reached its answer?
 
 ## Citi · Senior Analyst, AI & Data Products
 
