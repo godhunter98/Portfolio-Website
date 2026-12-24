@@ -1,7 +1,10 @@
 ---
-title: "Portfolio Viewer – CLI tool with SQLite + Yahoo Finance"
+title: "Portfolio tracker"
 date: 2025-01-04
-hiddenInHomeList: true
+weight: 5
+category: "Finance"
+summary: "Track holdings and fetch market prices from the terminal with SQLite and Yahoo Finance."
+repo: "portfolio_sql_cli_tool"
 ---
 
 A **command-line portfolio tracker** that stores holdings in a local **SQLite database** and fetches prices automatically from **Yahoo Finance**.
@@ -21,4 +24,4 @@ Originally built as my **CS50 final project**, but designed to be genuinely usef
 - `yfinance` for market data
 - Clean, argument-based CLI (`portfolio_tool.py`)
 
-This project shows my comfort with **Python, databases, APIs, and building real tools**, not just notebooks.
+{{< source >}}

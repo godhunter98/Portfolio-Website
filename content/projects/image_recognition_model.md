@@ -1,7 +1,10 @@
 ---
-title: "Fashion Image Recognition – CNN with 98% Accuracy"
+title: "Fashion classifier"
 date: 2025-01-07
-hiddenInHomeList: true
+weight: 7
+category: "Computer vision"
+summary: "A PyTorch convolutional network classifies clothing images in a Streamlit app."
+repo: "image_recognition_model"
 ---
 
 This project implements a modern **Convolutional Neural Network** trained on the **Fashion-MNIST** dataset.
@@ -20,3 +23,5 @@ It’s a concrete example of:
 - Building and training a non-trivial model
 - Structuring code into reusable components
 - Wrapping models in a **simple app** for demos or stakeholders
+
+{{< source >}}

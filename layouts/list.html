@@ -1,0 +1,14 @@
+{{ define "main" }}
+  {{ $projects := .RegularPages.ByWeight }}
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ .Content }}
+  <div class="portfolio-grid">
+    {{ range $projects }}
+      <a class="project" href="{{ .RelPermalink }}">
+        <span class="field">{{ .Params.category }}</span>
+        <h2>{{ .Title }}</h2>
+        <p>{{ .Summary }}</p>
+      </a>
+    {{ end }}
+  </div>
+{{ end }}

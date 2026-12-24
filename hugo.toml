@@ -1,6 +1,6 @@
 baseURL = "https://godhunter98.github.io/Portfolio-Website/"
-languageCode = "en-us"
-title = "Nano Labs"
+locale = "en-us"
+title = "Harsh Malik"
 theme = "PaperMod"
 publishDir = "docs"
 enableRobotsTXT = true
@@ -12,13 +12,15 @@ enableRobotsTXT = true
 
 [params]
   defaultTheme = "auto"
-  ShowReadingTime = true
+  hideMeta = true
+  calendly = "https://calendly.com/harshworkspace/30min"
+  email = "harshworkspace@gmail.com"
   ShowCodeCopyButtons = true
   ShowBreadCrumbs = true
   ShowPostNavLinks = true
   ShowToc = false
   mainSections = ["projects"]
-  description = "Nano Labs – Harsh Malik's experiments in machine learning, AI tooling, and financial systems."
+  description = "Harsh Malik, AI application engineer building Python agents, financial data tools and evaluation systems."
   author = "Harsh Malik"
 
 
@@ -48,12 +50,6 @@ enableRobotsTXT = true
     weight = 3
 
   [[menu.main]]
-    name = "Get in Touch"
+    name = "Contact"
     url  = "/get_in_touch/"
     weight = 4
-  
-
-
-[markup]
-  [markup.goldmark.renderer]
-    unsafe = true

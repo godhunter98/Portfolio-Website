@@ -1,14 +1,17 @@
 ---
-title: "nano_transformers – Building a GPT-style model from scratch"
+title: "Shakespeare GPT"
 date: 2025-01-01
-hiddenInHomeList: true
+weight: 3
+category: "Transformers"
+summary: "I trained a small decoder-only transformer on Shakespeare to learn how attention and sampling work."
+repo: "nano_transformers"
 ---
 
 I built a small **decoder-only transformer (Shakespeare GPT)** from scratch in PyTorch, inspired by Andrej Karpathy’s nanoGPT series.
 
 ### Why I built this
 
-There’s only one real way to understand transformers — **implement them yourself**:
+I wanted to see how each part of the model affects the text it generates. I implemented the following components in PyTorch.
 
 - Tokenization
 - Embeddings
@@ -24,10 +27,4 @@ There’s only one real way to understand transformers — **implement them your
 
 The model was trained on a **Tesla T4 GPU**, and I was able to drive the training loss down to around **0.97**.
 
-### Why it matters
-
-This project shows:
-
-- I understand the internals of **transformers**, not just how to call an API  
-- I can read theory, translate it to working code, and diagnose training behaviour  
-- I care about doing things the “hard way” at least once to deeply learn them
+{{< source >}}

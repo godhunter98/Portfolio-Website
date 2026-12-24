@@ -1,7 +1,10 @@
 ---
-title: "Text-to-SQL Finetuned LLMs"
+title: "Text to SQL"
 date: 2025-01-03
-hiddenInHomeList: true
+weight: 4
+category: "Language models"
+summary: "Fine-tuned language models turn everyday questions into SQL queries."
+repo: "finetuned_SQL_LLMs"
 ---
 
 In this project, I fine-tuned small language models to convert **English questions → SQL queries**.
@@ -21,6 +24,4 @@ WHERE signup_date >= DATE('now', '-7 days')
   AND order_count > 3;
 ```
 
-What’s inside
-	•	Finetune_SQL.ipynb – notebook for preparing training data, formatting prompts, and running the fine-tuning loop
-	•	README with the high-level idea
+{{< source >}}
