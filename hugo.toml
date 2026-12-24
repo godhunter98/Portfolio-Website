@@ -13,7 +13,7 @@ enableRobotsTXT = true
 [params]
   defaultTheme = "auto"
   hideMeta = true
-  calendly = "https://calendly.com/harshworkspace"
+  calendly = "https://calendly.com/harshworkspace/30min"
   email = "harshworkspace@gmail.com"
   ShowCodeCopyButtons = true
   ShowBreadCrumbs = true
