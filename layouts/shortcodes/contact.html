@@ -2,6 +2,7 @@
 <button class="copy" type="button" aria-live="polite">Copy email</button></p>
 <p>{{ range site.Params.socialIcons }}<a href="{{ .url }}">{{ if eq .name "github" }}GitHub{{ else }}LinkedIn{{ end }} ↗</a> · {{ end }}
 <a href="{{ "Harsh_Malik_Resume.pdf" | relURL }}">Résumé (PDF)</a></p>
+<p><a href="{{ site.Params.calendly }}" target="_blank" rel="noopener noreferrer">Book a call on Calendly</a></p>
 <script>
   const copyButton = document.querySelector('.copy');
   copyButton.addEventListener('click', async () => {

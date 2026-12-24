@@ -1,28 +1,7 @@
 {{ define "main" }}
   {{ $projects := .RegularPages.ByWeight }}
-  {{ if .IsHome }}
-    {{ $projects = first 3 (where site.RegularPages.ByWeight "Section" "projects") }}
-    <section class="intro">
-      <div>
-        <span class="field">{{ .Title }}</span>
-        <h1>Harsh Malik</h1>
-        {{ .Content }}
-        <div class="actions">
-          <a class="cta" href="{{ "get_in_touch/" | relURL }}">Get in touch ↗</a>
-          <a href="{{ "Harsh_Malik_Resume.pdf" | relURL }}">Résumé (PDF) ↓</a>
-        </div>
-      </div>
-      {{ $portrait := (resources.Get "images/profile.jpg").Fill "600x680 top" }}
-      <img width="600" height="680" src="{{ $portrait.RelPermalink }}" alt="Harsh Malik">
-    </section>
-    <div class="section-head">
-      <h2>Selected projects</h2>
-      <a href="{{ "projects/" | relURL }}">All projects →</a>
-    </div>
-  {{ else }}
-    <h1 class="page-title">{{ .Title }}</h1>
-    {{ .Content }}
-  {{ end }}
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ .Content }}
   <div class="portfolio-grid">
     {{ range $projects }}
       <a class="project" href="{{ .RelPermalink }}">
