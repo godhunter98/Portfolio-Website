@@ -1,141 +1,23 @@
 ---
-title: "About"
+title: About me
+description: My work at Citi and Symbal building AI applications and evaluating financial models.
 ---
+I’m Harsh Malik, an AI application engineer based in Gurugram, India. My background in finance shapes the questions I ask when I build software. Where did this number come from? What happens if the data is incomplete? Can someone check how the agent reached its answer?
 
-I’m **Harsh Malik**, a curiosity-driven builder who likes working where  
-**machine learning, AI tooling, and financial systems** intersect.
+## Citi · Senior Analyst, AI & Data Products
 
-Right now I’m a **Product Analyst – AI & Data** at Citi, where I help design and test GenAI tools (OpenAI, Gemini, RAG) to make real workflows faster and less painful. Before that, I worked in **Financial Planning & Analysis**, building forecasting models, KPIs, and dashboards for a UK pension fund client.
+I joined Citi in June 2022 and became a Senior Analyst in June 2024. I build Python and FastAPI applications that connect OpenAI and Gemini models to financial data through SQL and internal APIs. Automating analysis and operational workflows improved processing efficiency by 40%.
 
----
+I design tools that validate inputs, log results and handle failures. I also build Streamlit dashboards so analysts can investigate exceptions.
 
-## Get in touch
+## Symbal · Finance expert, AI training and evaluation
 
-If you’d like to talk about roles, collaborations, or projects, here are the easiest ways to reach me.
+Since April 2026, I’ve worked part-time on investment banking benchmarks. I write tasks and reference answers, check formulas and valuation assumptions, and turn recurring model errors into test cases.
 
-<div class="about-actions">
-  <button type="button" class="btn-primary" id="copy-email-btn">
-    📧 Copy email
-  </button>
-  <a class="btn-ghost"
-     href="/Portfolio-Website/Harsh_Malik_Resume_2025.pdf"
-     target="_blank"
-     rel="noopener noreferrer">
-    📄 View Résumé
-  </a>
-</div>
+## Earlier work and education
 
-<p class="about-more-contact">
-  Prefer LinkedIn or want more options? See the <a href="/Portfolio-Website/get_in_touch/">Get in Touch</a> page.
-</p>
+At Finkarma, I built PyTorch models to forecast brokerage and fund expenses. At EY, I reconciled transaction data for corporate tax clients.
 
----
+I hold a Bachelor of Business Administration from GGSIPU and cleared CFA Level II in 2025.
 
-## 🧠 What I like working on
-
-I’m happiest when I’m building things that are both **technical and useful**:
-
-- **ML & LLM experiments** – from-scratch transformers, text-to-SQL models, CNNs  
-- **Developer & analyst tools** – CLIs, small web apps, dashboards, little “power tools”  
-- **Finance & data problems** – forecasting, risk/return, portfolio tracking, process automation  
-
-On GitHub you’ll find projects like:
-
-- `nano_transformers` – a GPT-style model implemented in PyTorch  
-- Text-to-SQL finetuned LLMs for analytics workflows  
-- A **CLI portfolio tracker** using SQLite + Yahoo Finance  
-- A **Fashion-MNIST CNN** with a small Streamlit demo  
-
----
-
-## 🚀 Snapshot of what I use
-
-<div class="badge-grid">
-  <div>
-    <h3>💻 Languages & Tools</h3>
-    <div class="badge-row">
-      <span class="badge">🐍 Python</span>
-      <span class="badge">🔥 PyTorch</span>
-      <span class="badge">🗄️ SQL</span>
-      <span class="badge">⚡ FastAPI</span>
-      <span class="badge">📊 Pandas</span>
-      <span class="badge">🧪 Jupyter / VS Code</span>
-    </div>
-  </div>
-
-  <div>
-    <h3>📈 Finance & Analytics</h3>
-    <div class="badge-row">
-      <span class="badge badge-soft">FP&amp;A</span>
-      <span class="badge badge-soft">Equity Research</span>
-      <span class="badge badge-soft">Derivatives</span>
-      <span class="badge badge-soft">Portfolio Tracking</span>
-      <span class="badge badge-soft">Forecasting Models</span>
-    </div>
-  </div>
-
-  <div>
-    <h3>🎓 Credentials</h3>
-    <div class="badge-row">
-      <span class="badge badge-accent">CFA Level II Cleared</span>
-      <span class="badge badge-accent">CS50P – Python</span>
-      <span class="badge badge-accent">Data Analyst with Python</span>
-      <span class="badge badge-accent">Bloomberg Market Concepts</span>
-    </div>
-  </div>
-
-</div>
-
----
-
-## 📚 How I learn
-
-My learning style is simple:
-
-> 1. Find a concept that feels slightly scary.  
-> 2. Implement it end-to-end.  
-> 3. Explain it in **plain language** until it feels obvious.
-
-That’s how I’ve approached:
-
-- Transformers and attention  
-- Basic RL and model training loops  
-- Concurrency, APIs, and backend patterns in Python  
-- Financial modelling and derivatives  
-
----
-
-## 🔍 What I’m exploring now
-
-- Making **LLM-powered tools** that are actually reliable enough to use at work  
-- Better personal finance & analytics dashboards for myself and friends  
-- Cleaner ways to package small experiments so others can play with them too  
-
-If any of this overlaps with what you’re building—or what your team is hiring for—  
-I’d love to talk.
-
-
-
-<!-- The script to copy email to clipboard! -->
-<script>
-  (function () {
-    const btn = document.getElementById("copy-email-btn");
-    if (!btn) return;
-
-    const email = "harshworkspace@gmail.com";
-
-    btn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(email);
-        const originalText = btn.textContent;
-        btn.textContent = "Copied!";
-        setTimeout(() => {
-          btn.textContent = originalText;
-        }, 1500);
-      } catch (err) {
-        console.error("Clipboard error:", err);
-        alert("Could not copy email. Please copy manually: " + email);
-      }
-    });
-  })();
-</script>
+{{< contact >}}

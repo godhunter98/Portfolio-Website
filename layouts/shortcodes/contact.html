@@ -1,0 +1,16 @@
+<p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+<button class="copy" type="button" aria-live="polite">Copy email</button></p>
+<p>{{ range site.Params.socialIcons }}<a href="{{ .url }}">{{ if eq .name "github" }}GitHub{{ else }}LinkedIn{{ end }} ↗</a> · {{ end }}
+<a href="{{ "Harsh_Malik_Resume.pdf" | relURL }}">Résumé (PDF)</a></p>
+<script>
+  const copyButton = document.querySelector('.copy');
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(copyButton.previousElementSibling.textContent);
+      copyButton.textContent = 'Copied!';
+    } catch {
+      copyButton.textContent = 'Select the email to copy';
+    }
+    setTimeout(() => { copyButton.textContent = 'Copy email'; }, 2500);
+  });
+</script>

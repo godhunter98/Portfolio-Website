@@ -1,8 +1,10 @@
 ---
-title: "Personal Finance Dashboard – Net Worth & Asset Allocation"
+title: "Personal finance dashboard"
 date: 2025-01-05
-hiddenInHomeList: true
-type : "Finance Tools"
+weight: 9
+category: "Finance"
+summary: "A design for tracking net worth across equities, funds, deposits and credit cards."
+repo: "Finance_dashboard"
 ---
 
 This project is a blueprint for a **personal finance dashboard** to track:
@@ -29,3 +31,5 @@ Planned features include:
 - Telegram alerts when net worth moves by more than 2% or hits a new high
 
 It ties my interests in **Python, markets, automation, and personal finance**.
+
+{{< source >}}

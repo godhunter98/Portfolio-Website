@@ -1,8 +1,10 @@
 ---
-title: "sparse_nano_transformer – Iterating on the base transformer"
+title: "Sparse transformers"
 date: 2025-01-02
-hiddenInHomeList: true
-type : "Transformers"
+weight: 6
+category: "Transformers"
+summary: "Experiments with attention, batching and training on a small language model."
+repo: "sparse_nano_transformer"
 ---
 
 This repo extends the original `nano_transformers` work into a more experimental playground.
@@ -14,3 +16,5 @@ I use it to:
 - Keep my understanding fresh by tweaking and breaking things
 
 It reflects how I learn: start with a clean baseline, then **iterate, refactor, and experiment**.
+
+{{< source >}}
