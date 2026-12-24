@@ -9,10 +9,17 @@
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
+  {{ with resources.Get "cat.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+  {{ with resources.Get "cat.js" | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
 </head>
 <body id="top">
   <header>
     <a href="#top" aria-label="Harsh Malik, home"><img width="46" height="27" alt="" src="mark.svg"></a>
+    <div class="cat-track">
+      <button id="desk-cat" type="button" aria-label="Pet the cat" hidden>
+        <canvas width="24" height="24" aria-hidden="true"></canvas>
+      </button>
+    </div>
     <nav aria-label="Main">
       <a href="#work">Work</a>
       <a href="#about">About</a>
