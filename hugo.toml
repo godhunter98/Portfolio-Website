@@ -20,7 +20,7 @@ enableRobotsTXT = true
   ShowPostNavLinks = true
   ShowToc = false
   mainSections = ["projects"]
-  description = "Harsh Malik, AI application engineer building Python agents, financial data tools and evaluation systems."
+  description = "Harsh Malik builds AI agents and Python backends for financial workflows. Explore his work with FastAPI, authentication, PostgreSQL and SQLite."
   author = "Harsh Malik"
 
 
