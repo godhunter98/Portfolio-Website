@@ -4,8 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="{{ .Permalink }}">
-  <title>Harsh Malik — AI Application Engineer</title>
-  <meta name="description" content="Harsh Malik builds and evaluates AI agents for financial workflows. Explore a coding agent, an Indian market brief and a small transformer built in PyTorch.">
+  {{ $title := printf "%s — %s" site.Title .Title }}
+  <title>{{ $title }}</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ site.Params.description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ "harsh-malik-preview.png" | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="628">
+  <meta property="og:image:alt" content="Harsh Malik, AI Application Engineer, beside a blue pixel-art workstation and cat.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="{{ site.Params.description }}">
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
@@ -39,7 +49,7 @@
         <p class="role"><span aria-hidden="true">&gt;_</span> AI Application Engineer</p>
         <h1 id="name">Harsh Malik<span>.</span></h1>
         <p class="intro">I build AI agents for financial analysts at <strong>Citi</strong>. At <strong>Symbal</strong>, I check the math behind AI-generated financial models.</p>
-        <p class="personal">After hours, I’m usually tinkering with a coding agent or figuring out what moved the Nifty.</p>
+        <p class="personal">I also build Python backends. I design REST APIs with FastAPI, handle authentication and work with SQL databases.</p>
         <div class="social">
           <a href="https://github.com/godhunter98"><img src="github.svg" alt="">GitHub</a>
           <a href="https://www.linkedin.com/in/harshmalik98/"><img src="linkedin.svg" alt="">LinkedIn</a>
@@ -61,12 +71,12 @@
             <path d="M10 1h4v2h-4zM6 3h4v2H6zm8 0h4v2h-4zM2 5h4v2H2zm16 0h4v2h-4zM1 7h2v10H1zm20 0h2v10h-2zM4 7h3v2H4zm13 0h3v2h-3zM7 9h3v2H7zm7 0h3v2h-3zM10 11h4v2h-1v8h-2v-8h-1zM2 17h4v2H2zm16 0h4v2h-4zM6 19h4v2H6zm8 0h4v2h-4zM10 21h4v2h-4z"/>
           </svg>
           <span><b>GlassBox</b><span class="summary">A coding agent you can follow, one tool call at a time.</span></span>
-          <span class="stack">Python · Pydantic · PostgreSQL</span>
+          <span class="stack">Python · Pydantic · SQLite</span>
         </summary>
         <div class="inside">
           <div>
             <h3>What did the agent actually change?</h3>
-            <p>I built a local coding agent that can inspect files, edit code and run commands. I wanted to see the decisions between my request and the final patch, and to pick up a session where I left off.</p>
+            <p>I built GlassBox so I could follow a coding agent from my first request to the final patch. It validates API keys for DeepSeek and OpenRouter and saves conversations in SQLite so I can pick up where I left off.</p>
             <a class="source" href="https://github.com/godhunter98/glassbox">GlassBox on GitHub</a>
           </div>
           <div class="example">
@@ -134,6 +144,7 @@ return sum(changes)
       <details class="more">
         <summary>More projects</summary>
         <div class="archive">
+          <a href="https://github.com/godhunter98/simple_agents">Simple Agents · PostgreSQL logs</a>
           <a href="https://github.com/godhunter98/finetuned_SQL_LLMs">Text to SQL</a>
           <a href="https://github.com/godhunter98/portfolio_sql_cli_tool">Portfolio tracker</a>
           <a href="https://github.com/godhunter98/sparse_nano_transformer">Sparse transformers</a>
@@ -150,8 +161,8 @@ return sum(changes)
       </div>
       <div>
         <p>I came to engineering through finance. At Finkarma, I used PyTorch to forecast brokerage and fund expenses. I joined Citi in 2022, became a Senior Analyst in 2024 and cleared CFA Level II in 2025.</p>
-        <p>Today I build Python services that connect language models to financial data at Citi. In my part-time work at Symbal, I check AI-generated financial models for errors in formulas, assumptions and accounting.</p>
-        <p>One question follows me from spreadsheets to agents. If a number looks wrong, can I trace it back to the step that produced it?</p>
+        <p>At Citi, I build FastAPI services that connect AI agents to internal APIs and SQL databases. I validate inputs, handle retries and log results so analysts can investigate failures. At Symbal, I review AI-generated financial models for errors in formulas, assumptions and accounting.</p>
+        <p>After hours, I’m usually tinkering with a coding agent or figuring out what moved the Nifty. In <a class="source" href="https://github.com/godhunter98/simple_agents">Simple Agents</a>, I log each run and its tool calls in PostgreSQL so I can trace an unexpected result back to the step that produced it.</p>
         <a class="source" href="Harsh_Malik_Resume.pdf">Read my résumé (PDF)</a>
       </div>
     </section>
