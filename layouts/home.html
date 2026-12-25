@@ -4,7 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="{{ .Permalink }}">
-  <title>Harsh Malik — AI Application Engineer</title>
+  {{ $title := printf "%s — %s" site.Title .Title }}
+  <title>{{ $title }}</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ site.Params.description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ "harsh-malik-preview.png" | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="628">
+  <meta property="og:image:alt" content="Harsh Malik, AI Application Engineer, beside a blue pixel-art workstation and cat.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="description" content="{{ site.Params.description }}">
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css">
